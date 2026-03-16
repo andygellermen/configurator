@@ -1,0 +1,1 @@
+"use strict";var RootMenuContainerView={template:"\n<div class=\"container pa-0 container--fluid\">\n    <slot></slot>\n</div>\n    "};
